@@ -10,7 +10,6 @@ An async multi-agent system that breaks a complex user task into smaller steps, 
 - [Architecture](#architecture)
 - [How It Works](#how-it-works)
 - [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
 - [Setup and Run](#setup-and-run)
 - [API Endpoints](#api-endpoints)
 - [Demo Workflow](#demo-workflow)
